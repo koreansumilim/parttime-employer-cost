@@ -1,0 +1,1202 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#EEF4F8">
+  <title>알바 인건비 계산기 — 사장님 총부담(주휴수당·4대보험·퇴직금) 계산</title>
+  <meta name="description" content="시급과 주 근무시간만 넣으면 주휴수당, 2027년 요율 사업주 4대보험, 퇴직금 적립까지 더한 사장님의 월 총 인건비와 시간당 실질 인건비를 계산하는 무료 도구. 회원가입 없이 모바일에서 바로.">
+  <meta name="keywords" content="알바 인건비 계산기, 사장님 인건비 계산, 인건비 계산기, 주휴수당 계산기, 사업주 4대보험 계산, 2027 4대보험 사업주 부담, 퇴직금 적립 계산, 알바 총부담, 시간당 실질 인건비">
+  <meta name="author" content="알바 인건비 계산기">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mgAqCzNkf-Hafx-MFRhesnmiX5JUXHTx2pTtI01GIb0">
+  <link rel="canonical" href="https://koreansumilim.github.io/parttime-employer-cost/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="알바 인건비 계산기">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="알바 인건비 계산기 — 사장님 총부담(주휴수당·4대보험·퇴직금) 계산">
+  <meta property="og:description" content="시급과 주 근무시간만 넣으면 주휴수당, 사업주 4대보험, 퇴직금 적립까지 더한 사장님의 월 총 인건비를 바로 계산해요. 2027년 요율 기준 무료 도구.">
+  <meta property="og:url" content="https://koreansumilim.github.io/parttime-employer-cost/">
+  <meta property="og:image" content="https://koreansumilim.github.io/parttime-employer-cost/previews/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="알바 인건비 계산기 — 사장님 총부담(주휴수당·4대보험·퇴직금) 계산">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="알바 인건비 계산기 — 사장님 총부담(주휴수당·4대보험·퇴직금) 계산">
+  <meta name="twitter:description" content="주휴수당·사업주 4대보험·퇴직금 적립까지 더한 사장님의 월 총 인건비와 시간당 실질 인건비를 계산. 2027년 요율 기준 무료.">
+  <meta name="twitter:image" content="https://koreansumilim.github.io/parttime-employer-cost/previews/og.png">
+  <meta name="twitter:image:alt" content="알바 인건비 계산기 — 사장님 총부담(주휴수당·4대보험·퇴직금) 계산">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2323607F'/%3E%3Crect x='14' y='10' width='36' height='44' rx='8' fill='%23fff'/%3E%3Cpath d='M21 23h22M21 31h22M21 39h12' stroke='%23BFDDEB' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='43' cy='42' r='7' fill='%23C0691E'/%3E%3Cpath d='M43 38v8M40 42h6' stroke='%23fff' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E" type="image/svg+xml">
+  <script type="application/ld+json" id="app-jsonld">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "알바 인건비 계산기 — 사장님 총부담(주휴수당·4대보험·퇴직금) 계산",
+    "url": "https://koreansumilim.github.io/parttime-employer-cost/",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "ko",
+    "description": "시급과 주 근무시간을 넣으면 주휴수당, 2027년 요율 사업주 4대보험, 퇴직금 적립까지 더한 사장님의 월 총 인건비와 시간당 실질 인건비를 계산하는 무료 도구예요.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+    "isAccessibleForFree": true,
+    "featureList": [
+      "시급 × 주 근무시간으로 주급·월 예상 급여 계산",
+      "주 15시간 이상 주휴수당(주 40시간 비례) 계산",
+      "2027년 요율 사업주 4대보험(국민연금·건강보험·장기요양·고용보험) 계산",
+      "1년 이상 근무 시 퇴직금 월 1/12 적립액 계산",
+      "월 총부담·시간당 실질 인건비·항목별 비중 표시",
+      "4대보험 가입 대상 기준 안내와 결과 복사·CSV 저장"
+    ]
+  }
+  </script>
+  <script type="application/ld+json" id="faq-jsonld">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "주휴수당은 언제 붙나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A. 4주를 평균해 주 소정근로시간이 15시간 이상이고, 1주간의 소정근로일을 모두 개근하고 근로관계가 이어지면 1주에 평균 1회 이상 유급휴일(주휴수당)을 줘야 해요(근로기준법 제55조 제1항, 같은 법 시행령 제30조). 금액은 (주 소정근로시간 ÷ 40) × 8시간 × 시급으로 계산해요. 주 20시간이면 주휴 4시간분이에요."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "4대보험 사업주 부담률은 2027년 기준 얼마인가요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A. 2027년 기준 사업주 부담은 국민연금 5%(총 10%), 건강보험 3.595%(총 7.19%), 장기요양은 사업주 건강보험료의 13.90%, 고용보험은 실업급여 1.0%에 고용안정·직업능력개발 0.25%~0.85%(150인 미만 0.25%)를 더한 금액이에요. 산재보험은 업종별로 달라 계산에 넣지 않았어요."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "2027년부터 고용보험 가입 기준이 바뀌었나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A. 네. 2027년 1월 1일부터 고용보험은 근로시간 대신 한 사업장에서 받는 월 보수를 기준으로 삼아요. 월 보수가 80만원 이상이면 근무시간과 관계없이 가입 대상이고, 80만원 미만이어도 3개월 이상 계속 근무하거나 일용근로자면 가입 대상이에요(고용보험법 제10조, 같은 법 시행령 제3조). 보험료율은 2027년부터 노사 각각 1.0%예요."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "국민연금·건강보험은 주 15시간 이상이면 가입되나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A. 국민연금과 건강보험은 1개월 소정근로시간이 60시간 이상이면 가입 대상이에요(국민연금법 시행령 제2조, 국민건강보험법 시행령 제9조). 주 15시간은 한 달로 환산하면 약 65시간이라 대부분 가입 대상이 되고, 주 14시간(월 약 60.8시간)처럼 60시간을 넘으면 주 15시간 미만이어도 가입 대상이 될 수 있어요. 60시간이 안 되면 원칙적으로 제외되지만, 3개월 이상 근무하며 사장님이 동의하면 국민연금에 넣을 수 있어요."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "퇴직금은 매달 얼마를 적립해야 하나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A. 1년 이상 계속 근무하고 4주 평균 주 15시간 이상이면 퇴직금이 생겨요(근로자퇴직급여 보장법 제4조·제8조). 계속근로 1년에 30일분 이상의 평균임금이라, 월 급여(주휴수당 포함)의 1/12(약 8.33%)을 매달 적립한다고 보고 계산했어요. 실제 퇴직금은 퇴직 전 3개월 평균임금으로 정산하므로 이 금액과 조금 다를 수 있고, 1년 미만이면 퇴직금 의무가 없어요."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "주 15시간 미만 알바는 사장님 부담이 없나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A. 주휴수당과 퇴직금은 4주 평균 주 소정근로시간이 15시간 미만이면 없어요(근로기준법 제18조 제3항, 근로자퇴직급여 보장법 제4조). 다만 월 소정근로시간이 60시간 이상이면 국민연금·건강보험에 가입해야 하고, 2027년부터는 월 보수가 80만원 이상이거나 3개월 이상 계속 근무하면 근무시간과 관계없이 고용보험에도 가입해야 해요. 산재보험은 첫날부터 적용돼요."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "5인 미만 사업장도 주휴수당·4대보험·퇴직금을 줘야 하나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A. 네. 주휴수당(근로기준법 제55조 제1항)과 4대보험, 퇴직금은 상시 근로자 5명 미만 사업장에도 적용돼요. 다만 연차유급휴가(제60조)와 연장·야간·휴일 가산수당(제56조) 등은 5인 미만에 적용되지 않아요."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "산재보험은 왜 계산에서 빠졌나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A. 산재보험료는 사업 종류(업종)마다 요율이 달라서 한 가지 숫자로 계산할 수 없어요. 2027년 전 업종 평균은 약 1.47%이고 전액 사업주가 부담해요. 실제로는 업종별 요율을 확인해 반드시 가입·납부해야 하고, 사업주 부담을 조금 더 넉넉히 잡고 싶다면 월 보수에 업종 요율을 곱해 더해 보세요."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "근로자가 내는 4대보험료도 사장님 부담인가요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A. 아니요. 국민연금 5%, 건강보험 3.595%, 장기요양, 고용보험 1.0% 같은 근로자 부담분은 급여에서 공제해 사장님이 대신 납부하는 돈이에요. 이미 급여에 들어 있으므로 사장님 총부담에 따로 더하지 않았어요. 소득세·지방소득세도 급여에서 공제되며 이 계산기에는 넣지 않았어요."
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root{
+      --bg:#EEF4F8;
+      --card:#FFFFFF;
+      --ink:#1E2A35;
+      --ink2:#52616E;
+      --ink3:#8393A0;
+      --line:#D6E5EE;
+      --line2:#E8F0F5;
+      --blue:#23607F;
+      --blue-dark:#15465D;
+      --blue-soft:#DEEEF6;
+      --amber:#B5621A;
+      --amber-dark:#8A470E;
+      --amber-soft:#FCEBD8;
+      --green:#1F7A63;
+      --green-soft:#DCF3EA;
+      --rose:#B4433F;
+      --rose-soft:#FBE6E5;
+      --shadow:0 8px 24px rgba(21,70,93,.08);
+    }
+    *{box-sizing:border-box}
+    html{-webkit-text-size-adjust:100%}
+    body{
+      margin:0;
+      background:
+        radial-gradient(900px 460px at 102% -10%, #FCEBD8 0%, rgba(252,235,216,0) 60%),
+        radial-gradient(780px 520px at -12% 4%, #D8EBF5 0%, rgba(216,235,245,0) 62%),
+        var(--bg);
+      color:var(--ink);
+      font-family:"Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", system-ui, -apple-system, sans-serif;
+      font-size:16px;
+      line-height:1.55;
+      letter-spacing:-.01em;
+      word-break:keep-all;
+    }
+    [hidden]{display:none !important}
+    .sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+    .wrap{max-width:1080px;margin:0 auto;padding:14px 14px 96px}
+    a{color:var(--blue-dark)}
+    a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid rgba(35,96,127,.42);outline-offset:2px}
+
+    /* ── 헤더 ── */
+    .hero{
+      display:flex;align-items:center;justify-content:space-between;gap:12px;
+      background:linear-gradient(135deg,#FFFFFF 0%,#E4F1F8 56%,#FDF0E1 100%);
+      border:1px solid var(--line);border-radius:26px;padding:18px 16px;box-shadow:var(--shadow);
+    }
+    .hero-text{min-width:0}
+    .eyebrow{
+      display:inline-flex;align-items:center;gap:6px;margin:0 0 8px;
+      background:#FFFFFF;border:1px solid #BFD9E8;border-radius:999px;padding:4px 11px;
+      font-size:12px;font-weight:700;color:var(--blue-dark);line-height:1.4;
+    }
+    .hero h1{margin:0 0 6px;font-size:clamp(25px,7vw,37px);line-height:1.18;letter-spacing:-.035em;font-weight:800}
+    .lead{margin:0;color:var(--ink2);font-size:14.5px;line-height:1.6}
+    .lead strong{color:var(--blue-dark);font-weight:800;white-space:nowrap}
+    .hero-icon{flex:none;width:84px;height:84px}
+
+    /* ── 레이아웃 ── */
+    .layout{display:grid;gap:14px;margin-top:14px;grid-template-columns:minmax(0,1fr)}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:17px 16px;box-shadow:var(--shadow);min-width:0}
+    .card h2{margin:0;font-size:18px;letter-spacing:-.03em;font-weight:800}
+
+    /* ── 입력 폼 ── */
+    .form h2{margin-bottom:4px}
+    .form-lead{margin:0 0 12px;font-size:13px;color:var(--ink2)}
+    .field{margin:0 0 14px;padding:0;border:0;min-width:0}
+    .field > label,.field > legend{display:block;padding:0;margin:0 0 6px;font-size:13.5px;font-weight:800;color:var(--ink);letter-spacing:-.02em}
+    .field input[type="number"],.field select{
+      width:100%;min-height:48px;border:1.5px solid #C5DCE9;border-radius:13px;
+      padding:10px 12px;font-size:16px;font-weight:700;color:var(--ink);background:#F9FCFE;
+      font-family:inherit;letter-spacing:0;
+    }
+    .field input:hover,.field select:hover{border-color:#9AC4D8}
+    .hint{margin:5px 0 0;font-size:12.5px;color:var(--ink2);line-height:1.5}
+    .check{
+      display:flex;align-items:flex-start;gap:10px;margin:0 0 12px;padding:11px 12px;
+      border:1.5px solid #C5DCE9;border-radius:13px;background:#F9FCFE;cursor:pointer;
+    }
+    .check input{flex:none;width:20px;height:20px;margin:2px 0 0;accent-color:var(--blue)}
+    .check span{display:block;font-size:13.5px;font-weight:800;color:var(--ink);line-height:1.45}
+    .check small{display:block;margin-top:2px;font-size:12px;font-weight:600;color:var(--ink2);line-height:1.5}
+    .form-msg{margin:0 0 10px;font-size:13px;font-weight:700;color:var(--ink2);min-height:0}
+    .form-msg.is-error{color:var(--rose);background:var(--rose-soft);border-radius:12px;padding:8px 11px}
+    .form-msg.is-warn{color:var(--amber-dark);background:var(--amber-soft);border-radius:12px;padding:8px 11px}
+    .form-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+    .btn{
+      appearance:none;border:0;border-radius:13px;min-height:46px;padding:10px 16px;
+      font-family:inherit;font-size:14.5px;font-weight:800;letter-spacing:-.01em;cursor:pointer;
+      background:var(--blue);color:#fff;box-shadow:0 6px 14px rgba(35,96,127,.22);
+    }
+    .btn:hover{background:var(--blue-dark)}
+    .btn:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
+    .btn.ghost{background:#fff;color:var(--blue-dark);border:1.5px solid #C5DCE9;box-shadow:none}
+    .btn.ghost:hover{background:var(--blue-soft)}
+    .btn.small{min-height:44px;padding:8px 12px;font-size:13.5px}
+
+    /* ── 결과 ── */
+    .result-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+    .result-meta{margin:3px 0 0;font-size:12.5px;color:var(--ink2);font-weight:600}
+    .actions{display:flex;gap:8px;flex-wrap:wrap}
+    .hero-cost{
+      background:linear-gradient(135deg,#15465D 0%,#23607F 48%,#2C7C6C 132%);
+      color:#fff;border-radius:20px;padding:18px 16px;box-shadow:0 14px 28px rgba(21,70,93,.24);
+    }
+    .hc-label{margin:0;font-size:13px;font-weight:700;opacity:.86;letter-spacing:.02em}
+    .hc-big{margin:2px 0 0;display:flex;align-items:baseline;gap:5px;font-weight:800;line-height:1.05;letter-spacing:-.04em}
+    .hc-big #totalCost{font-size:clamp(34px,10.5vw,52px);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+    .hc-big small{font-size:18px;font-weight:700;opacity:.92}
+    .hc-sub{margin:8px 0 0;font-size:12.5px;opacity:.92;line-height:1.55}
+    .stats{margin:12px 0 0;display:grid;gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
+    .stat{background:#F5FAFD;border:1px solid var(--line);border-radius:14px;padding:9px 11px;min-width:0}
+    .stat dt{margin:0;font-size:11.5px;font-weight:700;color:var(--ink2);line-height:1.4}
+    .stat dd{margin:2px 0 0;font-size:15px;font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+    .stat dd small{display:block;margin-top:1px;font-size:11px;font-weight:600;color:var(--ink3)}
+    .bar{display:flex;height:14px;border-radius:999px;overflow:hidden;margin:14px 0 0;background:var(--line2)}
+    .bar span{display:block;height:100%;min-width:0}
+    .bar .seg-pay{background:#23607F}
+    .bar .seg-holiday{background:#5FA3BF}
+    .bar .seg-insurance{background:#C0691E}
+    .bar .seg-severance{background:#7FB8A8}
+    .bar-legend{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;color:var(--ink2);font-weight:600}
+    .bar-legend li{display:inline-flex;align-items:center;gap:5px}
+    .bar-legend i{display:inline-block;width:9px;height:9px;border-radius:3px}
+    .table-wrap{min-width:0;margin-top:12px}
+    table{width:100%;border-collapse:collapse;font-size:13.5px}
+    thead th{
+      text-align:left;font-size:12px;color:var(--ink2);font-weight:800;letter-spacing:-.01em;
+      padding:8px 6px;border-bottom:2px solid var(--line);white-space:nowrap;
+    }
+    thead th.r,tbody td.r{text-align:right}
+    tbody td{padding:9px 6px;border-bottom:1px solid var(--line2);vertical-align:middle}
+    tbody tr:last-child td{border-bottom:0}
+    td.won{font-variant-numeric:tabular-nums;font-weight:800;white-space:nowrap}
+    td.share{font-variant-numeric:tabular-nums;font-weight:700;color:var(--ink2);white-space:nowrap}
+    td .row-name{display:block;font-weight:800;color:var(--ink)}
+    td .row-group{display:inline-block;margin-right:5px;padding:1px 6px;border-radius:6px;font-size:10.5px;font-weight:800;vertical-align:1px}
+    .g-pay{background:var(--blue-soft);color:var(--blue-dark)}
+    .g-ins{background:var(--amber-soft);color:var(--amber-dark)}
+    .g-sev{background:var(--green-soft);color:var(--green)}
+    td .row-basis{display:block;margin-top:2px;font-size:11.5px;color:var(--ink3);line-height:1.45;font-weight:600}
+    tr.is-off td{color:var(--ink3)}
+    tr.is-off td.won{font-weight:700}
+    tr.total-row td{border-top:2px solid var(--line);background:#F7FBFD;font-weight:800}
+    .empty-row td{text-align:center;color:var(--ink2);padding:24px 10px;font-weight:600}
+    .totals{margin:10px 0 0;padding:10px 12px;background:#F5FAFD;border:1px solid var(--line);border-radius:13px;font-size:12.5px;font-weight:700;color:var(--ink2);line-height:1.6}
+    .totals b{color:var(--ink);font-weight:800}
+    .table-note{margin:7px 0 0;font-size:11.5px;color:var(--ink3);line-height:1.5}
+    .elig{margin:12px 0 0;padding:12px 12px 4px;background:#FBFDFE;border:1px solid var(--line);border-radius:15px}
+    .elig h3{margin:0 0 4px;font-size:13.5px;font-weight:800;color:var(--ink);letter-spacing:-.02em}
+    .elig-list{list-style:none;margin:0;padding:0}
+    .elig-list li{display:flex;align-items:flex-start;gap:7px;flex-wrap:wrap;padding:7px 0;border-top:1px solid var(--line2);font-size:12.5px;line-height:1.5}
+    .elig-list li:first-child{border-top:0}
+    .elig-name{flex:none;font-weight:800;color:var(--ink);min-width:74px}
+    .chip{display:inline-block;padding:2px 9px;border-radius:999px;font-size:11px;font-weight:800;white-space:nowrap;line-height:1.55;flex:none}
+    .chip.on{background:var(--green-soft);color:var(--green)}
+    .chip.off{background:#EEF2F5;color:var(--ink2)}
+    .chip.note{background:var(--amber-soft);color:var(--amber-dark)}
+    .elig-note{flex:1 1 100%;color:var(--ink2);font-weight:600;font-size:12px}
+    .action-msg{margin:8px 0 0;font-size:13px;font-weight:700;color:var(--green);min-height:1.2em}
+
+    /* ── 안내·FAQ·출처 ── */
+    .notes{margin-top:14px}
+    .notes ul{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+    .notes li{position:relative;padding-left:20px;font-size:13.5px;color:var(--ink2);line-height:1.6}
+    .notes li::before{content:"";position:absolute;left:2px;top:8px;width:8px;height:8px;border-radius:50%;background:var(--blue-soft);border:2px solid var(--blue)}
+    .faq{margin-top:14px}
+    .faq details{border-top:1px solid var(--line2)}
+    .faq details:first-of-type{border-top:0;margin-top:6px}
+    .faq summary{
+      list-style:none;cursor:pointer;display:flex;gap:8px;align-items:flex-start;
+      padding:12px 2px;font-size:14.5px;font-weight:800;color:var(--ink);line-height:1.5;
+    }
+    .faq summary::-webkit-details-marker{display:none}
+    .faq summary::after{content:"+";margin-left:auto;font-size:20px;line-height:1;color:var(--blue);font-weight:700;flex:none}
+    .faq details[open] summary::after{content:"–"}
+    .faq .q{flex:none;color:var(--blue);font-weight:800}
+    .faq-a{padding:0 2px 14px 24px;color:var(--ink2);font-size:13.5px;line-height:1.7}
+    .faq-a p{margin:0}
+    .sources{margin-top:14px}
+    .sources h2{margin-bottom:6px}
+    .asof{margin:0 0 10px;font-size:12.5px;font-weight:700;color:var(--blue-dark)}
+    .sources ol{margin:0 0 12px;padding-left:20px;display:grid;gap:6px;font-size:13px;color:var(--ink2);line-height:1.55}
+    .sources li a{color:var(--blue-dark);font-weight:700;text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
+    .disclaimer{margin:0;padding:12px 13px;background:#F5FAFD;border:1px solid var(--line);border-radius:14px;font-size:12.5px;color:var(--ink2);line-height:1.6}
+    .related{margin:12px 0 0;font-size:13.5px;font-weight:700;color:var(--ink2)}
+    .related a{color:var(--blue-dark);font-weight:800}
+    .footer{margin:20px 4px 0;text-align:center;font-size:12px;color:var(--ink3);line-height:1.6}
+    .noscript{margin:14px 0 0;padding:12px;border-radius:14px;background:var(--amber-soft);color:var(--amber-dark);font-size:13px;font-weight:700}
+
+    /* ── 모바일 하단 고정 합계 바 ── */
+    .mobile-bar{
+      position:fixed;left:0;right:0;bottom:0;z-index:20;
+      display:flex;align-items:center;justify-content:space-between;gap:10px;
+      padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));
+      background:rgba(21,70,93,.96);color:#fff;
+      box-shadow:0 -8px 20px rgba(21,70,93,.22);
+    }
+    .mobile-bar span{font-size:12px;font-weight:700;opacity:.86}
+    .mobile-bar b{font-size:16px;font-weight:800;font-variant-numeric:tabular-nums}
+    .mobile-bar a{
+      flex:none;color:#15465D;background:#fff;border-radius:10px;padding:7px 10px;
+      font-size:12px;font-weight:800;text-decoration:none;
+    }
+
+    /* ── 모바일 표 → 카드 ── */
+    @media (max-width:700px){
+      table,tbody,tr,td{display:block}
+      thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+      tbody tr{border:1px solid var(--line);border-radius:16px;padding:10px 12px;margin-bottom:9px;background:#FBFDFE}
+      tbody tr:last-child{margin-bottom:0}
+      tbody td{display:flex;align-items:center;justify-content:space-between;gap:12px;border:0;padding:4px 0;text-align:right;font-size:13px}
+      tbody td::before{content:attr(data-label);flex:none;font-size:12px;font-weight:800;color:var(--ink3);text-align:left}
+      tbody td.won,tbody td.share{white-space:normal}
+      tbody td.cell-name{display:block;text-align:left;padding:2px 0 6px}
+      tbody td.cell-name::before{content:none}
+      tbody td.cell-basis{display:block;text-align:left;padding:0 0 6px;font-size:12px;color:var(--ink2);line-height:1.5}
+      tbody td.cell-basis::before{content:none}
+      tbody tr.total-row{background:#EEF6FA}
+      .empty-row{display:block}
+      .empty-row td{display:block;text-align:center}
+      .empty-row td::before{content:none}
+    }
+    @media (min-width:701px){
+      .mobile-bar{display:none}
+    }
+
+    /* ── 태블릿·데스크톱 ── */
+    @media (min-width:720px){
+      .wrap{padding:22px 20px 50px}
+      .hero{padding:26px 28px}
+      .hero-icon{width:100px;height:100px}
+      .card{padding:22px 24px}
+      .notes li{font-size:14px}
+      .stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+    }
+    @media (min-width:960px){
+      .layout{grid-template-columns:360px minmax(0,1fr);align-items:start}
+      .form{position:sticky;top:16px}
+    }
+    @media (prefers-reduced-motion:no-preference){
+      .btn,.check,.chip{transition:background .15s ease,border-color .15s ease,color .15s ease}
+    }
+    @media print{
+      body{background:#fff}
+      .form,.actions,.mobile-bar{display:none !important}
+      .card,.hero-cost{box-shadow:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">무료 계산기 · 사장님 총부담 · 2027.1.1 기준</p>
+        <h1>알바 인건비 계산기</h1>
+        <p class="lead">시급과 주 근무시간만 넣으면 <strong>주휴수당</strong>·<strong>사업주 4대보험</strong>·<strong>퇴직금 적립</strong>까지 더한 <strong>총부담</strong>을 보여 줘요.</p>
+      </div>
+      <svg class="hero-icon" viewBox="0 0 96 96" aria-hidden="true" focusable="false">
+        <rect x="16" y="8" width="54" height="72" rx="12" fill="#FFFFFF" stroke="#B9D6E5" stroke-width="3"/>
+        <path d="M27 26h32M27 38h32M27 50h18" stroke="#9CC3D6" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="68" cy="66" r="16" fill="#B5621A"/>
+        <path d="M68 57v18M60 66h16" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+    </header>
+
+    <main id="calc" class="layout">
+      <!-- 1. 입력 폼 (모바일 먼저, 데스크톱 왼쪽) -->
+      <section class="card form" aria-labelledby="formTitle">
+        <h2 id="formTitle">알바 조건 입력</h2>
+        <p class="form-lead">값을 바꾸면 오른쪽(아래) 결과가 바로 바뀌어요.</p>
+
+        <div class="field">
+          <label for="wage">시급 (원)</label>
+          <input type="number" id="wage" name="wage" value="10700" min="0" max="1000000" step="10" inputmode="numeric" autocomplete="off">
+          <p class="hint">2027년 최저임금은 10,700원이에요. 주휴수당을 뺀 기본 시급을 넣어 주세요.</p>
+        </div>
+
+        <div class="field">
+          <label for="hours">주 소정근로시간 (시간/주)</label>
+          <input type="number" id="hours" name="hours" value="20" min="0" max="40" step="0.5" inputmode="decimal" autocomplete="off">
+          <p class="hint">휴게시간을 뺀 근로계약서상 주 근무시간이에요. 40시간을 넘는 연장근로는 빼고 넣어 주세요.</p>
+        </div>
+
+        <div class="field">
+          <label for="size">사업장 규모 (고용보험 추가 요율)</label>
+          <select id="size" name="size">
+            <option value="under150" selected>150인 미만 (0.25%)</option>
+            <option value="priority">150인 이상 우선지원 대상기업 (0.45%)</option>
+            <option value="large">150인 이상 ~ 1,000인 미만 (0.65%)</option>
+            <option value="public">1,000인 이상·국가·지방자치단체 (0.85%)</option>
+          </select>
+          <p class="hint">고용안정·직업능력개발사업 요율은 사업주만 부담해요. 작은 가게는 보통 150인 미만이에요.</p>
+        </div>
+
+        <label class="check">
+          <input type="checkbox" id="threeMonths" name="threeMonths">
+          <span>3개월 이상 계속 근무 예정<small>월 보수가 80만원 미만이어도 3개월 이상 계속 근무하면 고용보험에 가입해요.</small></span>
+        </label>
+
+        <label class="check">
+          <input type="checkbox" id="longTerm" name="longTerm" checked>
+          <span>1년 이상 계속 근무 예정<small>1년 이상이고 주 15시간 이상이면 퇴직금을 매달 1/12씩 쌓아 둬야 해요.</small></span>
+        </label>
+
+        <p class="form-msg" id="formMsg" role="status"></p>
+
+        <div class="form-foot">
+          <button type="button" class="btn ghost small" id="resetBtn">기본 예시로 되돌리기</button>
+        </div>
+      </section>
+
+      <!-- 2. 결과 -->
+      <section class="card result" aria-labelledby="resultTitle">
+        <div class="result-head">
+          <div>
+            <h2 id="resultTitle">사장님 월 총 인건비</h2>
+            <p class="result-meta" id="resultMeta">2027-01-01 요율 기준 · 월 4.345주 환산</p>
+          </div>
+          <div class="actions">
+            <button type="button" class="btn small" id="copyBtn">결과 복사</button>
+            <button type="button" class="btn ghost small" id="csvBtn">CSV 저장</button>
+          </div>
+        </div>
+
+        <div class="hero-cost" id="heroCost" aria-live="polite" aria-atomic="true">
+          <p class="hc-label" id="hcLabel">사장님 월 총부담 (퇴직금 적립 포함)</p>
+          <p class="hc-big"><span id="totalCost">—</span><small>원</small></p>
+          <p class="hc-sub" id="totalSub">시급과 주 근무시간을 넣으면 바로 계산돼요.</p>
+        </div>
+
+        <dl class="stats">
+          <div class="stat"><dt>시간당 실질 인건비</dt><dd id="hourlyCost">—</dd></div>
+          <div class="stat"><dt>사업주 4대보험 (월)</dt><dd id="insuranceCost">—</dd></div>
+          <div class="stat"><dt>퇴직금 적립 (월)</dt><dd id="severanceCost">—</dd></div>
+          <div class="stat"><dt>주휴 포함 시급</dt><dd id="effectiveWage">—</dd></div>
+        </dl>
+
+        <div class="bar" id="costBar" role="img" aria-label="월 총부담 항목별 비중 막대">
+          <span class="seg-pay" id="barPay"></span>
+          <span class="seg-holiday" id="barHoliday"></span>
+          <span class="seg-insurance" id="barInsurance"></span>
+          <span class="seg-severance" id="barSeverance"></span>
+        </div>
+        <ul class="bar-legend" aria-hidden="true">
+          <li><i style="background:#23607F"></i>급여</li>
+          <li><i style="background:#5FA3BF"></i>주휴수당</li>
+          <li><i style="background:#C0691E"></i>사업주 4대보험</li>
+          <li><i style="background:#7FB8A8"></i>퇴직금 적립</li>
+        </ul>
+
+        <div class="table-wrap">
+          <table id="costTable">
+            <caption class="sr-only">월 인건비 항목별 금액과 비중</caption>
+            <thead>
+              <tr>
+                <th scope="col">항목</th>
+                <th scope="col">계산 기준</th>
+                <th scope="col" class="r">월 금액</th>
+                <th scope="col" class="r">비중</th>
+              </tr>
+            </thead>
+            <tbody id="costBody">
+              <tr class="empty-row"><td colspan="4">계산 준비 중이에요.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="totals" id="totalsLine"></p>
+        <p class="table-note" id="tableNote">항목별 금액은 원 단위 반올림이라 합계와 1~2원 차이가 날 수 있어요. 산재보험은 업종별 요율이라 계산에서 뺐어요.</p>
+
+        <div class="elig" id="eligBox">
+          <h3>적용 여부</h3>
+          <ul class="elig-list" id="eligList"></ul>
+        </div>
+
+        <p class="action-msg" id="actionMsg" role="status"></p>
+      </section>
+    </main>
+
+    <noscript><p class="noscript">이 계산기는 자바스크립트로 계산해요. 브라우저에서 자바스크립트를 켜 주세요.</p></noscript>
+
+    <section class="card notes" aria-labelledby="notesTitle">
+      <h2 id="notesTitle">알아 두세요</h2>
+      <ul>
+        <li>이 계산기는 2027년 1월 1일 기준 요율로 계산한 <strong>참고용 금액</strong>이에요. 실제 보험료는 기준소득월액 결정, 비과세 식대, 원 단위 절사, 해당 월에 따라 몇 원에서 몇만 원까지 달라질 수 있어요.</li>
+        <li>4대보험료는 <strong>월 보수(급여 + 주휴수당)</strong>에 요율을 곱해요. 국민연금은 기준소득월액 하한 41만원·상한 659만원(2026.7.~2027.6. 적용)을, 건강보험은 2027년 1월분부터 사업주 몫 하한 10,080원·상한 4,715,790원을 반영했어요.</li>
+        <li><strong>산재보험</strong>은 업종별 요율이 달라 계산에서 뺐어요(2027년 전 업종 평균 약 1.47%, 전액 사업주 부담). 실제로는 업종 요율로 반드시 가입·납부해야 해요.</li>
+        <li><strong>주휴수당</strong>은 4주를 평균해 주 소정근로시간이 15시간 이상이고, 1주간 소정근로일을 개근하고 근로관계가 이어질 때 발생해요. 이 계산기는 개근과 계속 근무를 가정해요.</li>
+        <li><strong>5인 미만 사업장</strong>에도 주휴수당(근로기준법 제55조 제1항)·4대보험·퇴직금은 적용돼요. 다만 연차유급휴가(제60조)와 연장·야간·휴일 가산수당(제56조) 등은 5인 미만에 적용되지 않아요.</li>
+        <li>근로자 부담분(국민연금 5%, 건강보험 3.595%, 장기요양, 고용보험 1.0%)은 급여에서 공제해 사장님이 대신 납부하는 돈이라 <strong>사장님 총부담에 넣지 않았어요</strong>. 소득세·지방소득세, 세금 신고, 급여명세서 작성도 다루지 않아요.</li>
+        <li>2027년 최저임금은 시간급 <strong>10,700원</strong>이에요(고용노동부 고시 제2026-60호). 시급이 이보다 낮으면 최저임금법 위반이 될 수 있어요.</li>
+      </ul>
+    </section>
+
+    <section class="card faq" aria-labelledby="faqTitle">
+      <h2 id="faqTitle">자주 묻는 질문</h2>
+
+      <details class="faq-item">
+        <summary><span class="q">Q.</span><span class="qt">주휴수당은 언제 붙나요?</span></summary>
+        <div class="faq-a"><p>A. 4주를 평균해 주 소정근로시간이 15시간 이상이고, 1주간의 소정근로일을 모두 개근하고 근로관계가 이어지면 1주에 평균 1회 이상 유급휴일(주휴수당)을 줘야 해요(근로기준법 제55조 제1항, 같은 법 시행령 제30조). 금액은 (주 소정근로시간 ÷ 40) × 8시간 × 시급으로 계산해요. 주 20시간이면 주휴 4시간분이에요.</p></div>
+      </details>
+
+      <details class="faq-item">
+        <summary><span class="q">Q.</span><span class="qt">4대보험 사업주 부담률은 2027년 기준 얼마인가요?</span></summary>
+        <div class="faq-a"><p>A. 2027년 기준 사업주 부담은 국민연금 5%(총 10%), 건강보험 3.595%(총 7.19%), 장기요양은 사업주 건강보험료의 13.90%, 고용보험은 실업급여 1.0%에 고용안정·직업능력개발 0.25%~0.85%(150인 미만 0.25%)를 더한 금액이에요. 산재보험은 업종별로 달라 계산에 넣지 않았어요.</p></div>
+      </details>
+
+      <details class="faq-item">
+        <summary><span class="q">Q.</span><span class="qt">2027년부터 고용보험 가입 기준이 바뀌었나요?</span></summary>
+        <div class="faq-a"><p>A. 네. 2027년 1월 1일부터 고용보험은 근로시간 대신 한 사업장에서 받는 월 보수를 기준으로 삼아요. 월 보수가 80만원 이상이면 근무시간과 관계없이 가입 대상이고, 80만원 미만이어도 3개월 이상 계속 근무하거나 일용근로자면 가입 대상이에요(고용보험법 제10조, 같은 법 시행령 제3조). 보험료율은 2027년부터 노사 각각 1.0%예요.</p></div>
+      </details>
+
+      <details class="faq-item">
+        <summary><span class="q">Q.</span><span class="qt">국민연금·건강보험은 주 15시간 이상이면 가입되나요?</span></summary>
+        <div class="faq-a"><p>A. 국민연금과 건강보험은 1개월 소정근로시간이 60시간 이상이면 가입 대상이에요(국민연금법 시행령 제2조, 국민건강보험법 시행령 제9조). 주 15시간은 한 달로 환산하면 약 65시간이라 대부분 가입 대상이 되고, 주 14시간(월 약 60.8시간)처럼 60시간을 넘으면 주 15시간 미만이어도 가입 대상이 될 수 있어요. 60시간이 안 되면 원칙적으로 제외되지만, 3개월 이상 근무하며 사장님이 동의하면 국민연금에 넣을 수 있어요.</p></div>
+      </details>
+
+      <details class="faq-item">
+        <summary><span class="q">Q.</span><span class="qt">퇴직금은 매달 얼마를 적립해야 하나요?</span></summary>
+        <div class="faq-a"><p>A. 1년 이상 계속 근무하고 4주 평균 주 15시간 이상이면 퇴직금이 생겨요(근로자퇴직급여 보장법 제4조·제8조). 계속근로 1년에 30일분 이상의 평균임금이라, 월 급여(주휴수당 포함)의 1/12(약 8.33%)을 매달 적립한다고 보고 계산했어요. 실제 퇴직금은 퇴직 전 3개월 평균임금으로 정산하므로 이 금액과 조금 다를 수 있고, 1년 미만이면 퇴직금 의무가 없어요.</p></div>
+      </details>
+
+      <details class="faq-item">
+        <summary><span class="q">Q.</span><span class="qt">주 15시간 미만 알바는 사장님 부담이 없나요?</span></summary>
+        <div class="faq-a"><p>A. 주휴수당과 퇴직금은 4주 평균 주 소정근로시간이 15시간 미만이면 없어요(근로기준법 제18조 제3항, 근로자퇴직급여 보장법 제4조). 다만 월 소정근로시간이 60시간 이상이면 국민연금·건강보험에 가입해야 하고, 2027년부터는 월 보수가 80만원 이상이거나 3개월 이상 계속 근무하면 근무시간과 관계없이 고용보험에도 가입해야 해요. 산재보험은 첫날부터 적용돼요.</p></div>
+      </details>
+
+      <details class="faq-item">
+        <summary><span class="q">Q.</span><span class="qt">5인 미만 사업장도 주휴수당·4대보험·퇴직금을 줘야 하나요?</span></summary>
+        <div class="faq-a"><p>A. 네. 주휴수당(근로기준법 제55조 제1항)과 4대보험, 퇴직금은 상시 근로자 5명 미만 사업장에도 적용돼요. 다만 연차유급휴가(제60조)와 연장·야간·휴일 가산수당(제56조) 등은 5인 미만에 적용되지 않아요.</p></div>
+      </details>
+
+      <details class="faq-item">
+        <summary><span class="q">Q.</span><span class="qt">산재보험은 왜 계산에서 빠졌나요?</span></summary>
+        <div class="faq-a"><p>A. 산재보험료는 사업 종류(업종)마다 요율이 달라서 한 가지 숫자로 계산할 수 없어요. 2027년 전 업종 평균은 약 1.47%이고 전액 사업주가 부담해요. 실제로는 업종별 요율을 확인해 반드시 가입·납부해야 하고, 사업주 부담을 조금 더 넉넉히 잡고 싶다면 월 보수에 업종 요율을 곱해 더해 보세요.</p></div>
+      </details>
+
+      <details class="faq-item">
+        <summary><span class="q">Q.</span><span class="qt">근로자가 내는 4대보험료도 사장님 부담인가요?</span></summary>
+        <div class="faq-a"><p>A. 아니요. 국민연금 5%, 건강보험 3.595%, 장기요양, 고용보험 1.0% 같은 근로자 부담분은 급여에서 공제해 사장님이 대신 납부하는 돈이에요. 이미 급여에 들어 있으므로 사장님 총부담에 따로 더하지 않았어요. 소득세·지방소득세도 급여에서 공제되며 이 계산기에는 넣지 않았어요.</p></div>
+      </details>
+    </section>
+
+    <section class="card sources" aria-labelledby="sourcesTitle">
+      <h2 id="sourcesTitle">기준·출처</h2>
+      <p class="asof">제도 기준일: 2027-01-01 (국민연금 10% · 건강보험 7.19% · 장기요양 13.90% · 고용보험 실업급여 2.0% · 최저임금 10,700원)</p>
+      <ol>
+        <li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C55%EC%A1%B0" target="_blank" rel="noopener">근로기준법 제55조(휴일)</a> — 국가법령정보센터</li>
+        <li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C18%EC%A1%B0" target="_blank" rel="noopener">근로기준법 제18조(단시간근로자의 근로조건)</a> — 4주 평균 주 15시간 미만 제55조·제60조 제외, 국가법령정보센터</li>
+        <li><a href="https://www.moel.go.kr/minwon/fastcounsel/fastcounselView.do?inetDcssMngId=202303241150116601000" target="_blank" rel="noopener">고용노동부 빠른인터넷상담 — 단시간근로자 주휴수당 계산식</a> (2023. 3. 24.)</li>
+        <li><a href="https://www.moel.go.kr/minwon/fastcounsel/fastcounselView.do?inetDcssMngId=202408261129180740838" target="_blank" rel="noopener">고용노동부 빠른인터넷상담 — 5인 미만 사업장 주휴수당 적용</a> (2024. 8. 26.)</li>
+        <li><a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=270511" target="_blank" rel="noopener">국민연금법 일부개정법률(법률 제20903호)</a> — 부칙 제4조, 2027년 사업주·근로자 각 1만분의 500(5%), 국가법령정보센터</li>
+        <li><a href="https://www.4insure.or.kr/pbiz/ntcn/inscSmlCalcView.do" target="_blank" rel="noopener">4대사회보험 정보연계센터 — 2027년 보험료율·모의계산</a> (건강보험 7.19%, 장기요양 건강보험료 × 13.90%, 고용보험료율)</li>
+        <li><a href="https://www.4insure.or.kr/pbiz/feii/inscIntroView.do" target="_blank" rel="noopener">4대사회보험 정보연계센터 — 국민연금·고용보험 가입 및 부담 안내</a> (기준소득월액 41만~659만원, 고용안정 요율 0.25%~0.85%)</li>
+        <li><a href="https://moel.go.kr/news/enews/report/enewsView.do?news_seq=20490" target="_blank" rel="noopener">고용노동부 — 고용보험법 시행령 등 개정 시행령 국무회의 의결</a> (2026. 12. 29. · 2027.1.1. 시행, 고용보험 월 보수 80만원 기준·실업급여 1.8%→2.0%)</li>
+        <li><a href="https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20510" target="_blank" rel="noopener">고용노동부 — 2027년부터 이렇게 달라집니다</a> (2026. 12. 31. 보도참고자료)</li>
+        <li><a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1030452303" target="_blank" rel="noopener">근로자퇴직급여 보장법 제8조(퇴직금제도의 설정 등)</a> — 국가법령정보센터</li>
+        <li><a href="https://www.minimumwage.go.kr/customer/news/view.do?bultnId=4774" target="_blank" rel="noopener">최저임금위원회 — 2027년 적용 최저임금 고시 10,700원</a> (고용노동부 고시 제2026-60호, 2026. 8. 5.)</li>
+      </ol>
+      <p class="disclaimer">회사 규모·업종·비과세 급여·기준소득월액·해당 월에 따라 보험료가 달라질 수 있어요. 이 계산기는 2027년 1월 1일 기준 공개된 요율로 계산한 참고용 도구이며, 정확한 금액은 국민건강보험공단·국민연금공단·근로복지공단 고지서와 세무사 확인을 받아 주세요. 산재보험은 업종별 요율이 달라 제외했어요. 세금 신고·급여명세서 작성은 다루지 않아요.</p>
+      <p class="related">알바가 실제로 받는 돈(실수령액)이 궁금하면 → <a href="https://koreansumilim.github.io/hourly-wage-calc/" target="_blank" rel="noopener">시급·실수령액 계산기</a></p>
+    </section>
+
+    <footer class="footer">
+      <p>알바 인건비 계산기 · 제도 기준일 2027-01-01 · 무료 · 회원가입 없음 · 광고 없음</p>
+    </footer>
+  </div>
+
+  <div class="mobile-bar" id="mobileBar" aria-hidden="true">
+    <span>월 총부담 <b id="barTotal">—</b></span>
+    <a href="#resultTitle">내역 보기</a>
+  </div>
+
+  <script>
+  (function () {
+    'use strict';
+
+    /* ───────── 규칙 상수 (2027-01-01 기준) ───────── */
+    var RULES = {
+      asOf: '2027-01-01',
+      weeksPerMonth: 4.345,             // 월 평균 주수 (365 ÷ 7 ÷ 12)
+      minHolidayWeeklyHours: 15,        // 주휴수당·퇴직금: 4주 평균 주 15시간 이상
+      standardWeeklyHours: 40,          // 주휴 비례 기준 (근로기준법 제55조·시행령 제30조)
+      holidayHoursPerWeek: 8,           // 주 40시간 주휴 8시간
+      minWage: 10700,                   // 2027년 최저임금 (고용노동부 고시 제2026-60호)
+      pensionRate: 0.05,                // 국민연금 사업주 5% (총 10%, 법률 제20903호 부칙)
+      pensionMinBase: 410000,           // 기준소득월액 하한 (2026.7.~2027.6.)
+      pensionMaxBase: 6590000,          // 기준소득월액 상한 (2026.7.~2027.6.)
+      healthRate: 0.03595,              // 건강보험 사업주 3.595% (총 7.19%)
+      healthMinOwner: 10080,            // 사업주 몫 월 하한 (노사 합계 20,160원)
+      healthMaxOwner: 4715790,          // 사업주 몫 월 상한 (노사 합계 9,431,580원, 2027.1분~)
+      ltcRatio: 0.1390,                 // 장기요양 = 사업주 건강보험료 × 13.90%
+      unemploymentRate: 0.01,           // 고용보험 실업급여 사업주 1.0% (총 2.0%)
+      severanceRate: 1 / 12,            // 퇴직금 월 적립 1/12 (약 8.33%)
+      minInsuranceMonthlyHours: 60,     // 국민연금·건강보험: 월 소정근로시간 60시간 이상
+      employmentMinPay: 800000          // 고용보험: 2027년부터 월 보수 80만원 이상
+    };
+    var SIZES = {
+      under150: { rate: 0.0025, pct: '0.25', label: '150인 미만' },
+      priority: { rate: 0.0045, pct: '0.45', label: '150인 이상 우선지원 대상기업' },
+      large:    { rate: 0.0065, pct: '0.65', label: '150인 이상 ~ 1,000인 미만' },
+      public:   { rate: 0.0085, pct: '0.85', label: '1,000인 이상·국가·지방자치단체' }
+    };
+
+    /* ───────── 숫자 도우미 ───────── */
+    function roundWon(x) { return Math.round((Number(x) || 0) + 1e-9); }
+    function fmtNum(x) { return roundWon(x).toLocaleString('ko-KR'); }
+    function fmtWon(x) { return fmtNum(x) + '원'; }
+    function trimNum(x) {
+      var r = Math.round((Number(x) || 0) * 100) / 100;
+      return String(r);
+    }
+    function fmtHours(x) {
+      var r = Math.round((Number(x) || 0) * 100) / 100;
+      return r.toLocaleString('ko-KR', { maximumFractionDigits: 2 });
+    }
+    function pct1(x) { return (Math.round((Number(x) || 0) * 10) / 10).toFixed(1); }
+
+    /* ───────── 계산 규칙 ───────── */
+    // 주휴시간: 주 15시간 이상이면 min(주시간, 40) ÷ 40 × 8시간
+    function holidayHoursFor(weeklyHours) {
+      if (!(weeklyHours >= RULES.minHolidayWeeklyHours)) return 0;
+      return Math.min(weeklyHours, RULES.standardWeeklyHours) / RULES.standardWeeklyHours * RULES.holidayHoursPerWeek;
+    }
+
+    function compute(raw) {
+      raw = raw || {};
+      var wageStr = (raw.wage === null || raw.wage === undefined) ? '' : String(raw.wage).trim();
+      if (wageStr === '') return { ok: false, error: '시급을 입력해 주세요.' };
+      var wage = Number(wageStr);
+      if (!isFinite(wage)) return { ok: false, error: '시급을 숫자로 입력해 주세요.' };
+      if (wage <= 0) return { ok: false, error: '시급은 0원보다 커야 해요.' };
+
+      var hoursStr = (raw.weeklyHours === null || raw.weeklyHours === undefined) ? '' : String(raw.weeklyHours).trim();
+      if (hoursStr === '') return { ok: false, error: '주 근무시간을 입력해 주세요.' };
+      var hours = Number(hoursStr);
+      if (!isFinite(hours)) return { ok: false, error: '주 근무시간을 숫자로 입력해 주세요.' };
+      if (hours <= 0) return { ok: false, error: '주 근무시간은 0시간보다 커야 해요.' };
+      if (hours > RULES.standardWeeklyHours) return { ok: false, error: '주 소정근로시간은 40시간까지 계산할 수 있어요. 40시간을 넘는 시간은 연장근로 수당으로 따로 계산해요.' };
+
+      var sizeKey = SIZES[raw.size] ? raw.size : 'under150';
+      var size = SIZES[sizeKey];
+      var longTerm = !!raw.longTerm;
+      var threeMonths = !!raw.threeMonths;
+
+      var weeks = RULES.weeksPerMonth;
+      var weeklyPay = wage * hours;
+      var holidayHours = holidayHoursFor(hours);
+      var holidayApplies = holidayHours > 0;
+      var weeklyHolidayPay = holidayHours * wage;
+      var weeklyTotal = weeklyPay + weeklyHolidayPay;
+      var monthlyPay = weeklyPay * weeks;
+      var monthlyHoliday = weeklyHolidayPay * weeks;
+      var monthlyWage = monthlyPay + monthlyHoliday;          // 보수월액 (급여 + 주휴수당)
+      var monthlyHours = hours * weeks;                        // 월 근무시간
+      var monthlyPaidHours = (hours + holidayHours) * weeks;   // 월 유급시간
+
+      // 국민연금·건강보험·장기요양: 월 소정근로시간 60시간 이상
+      var phApplies = monthlyHours >= RULES.minInsuranceMonthlyHours - 1e-9;
+      var pensionBase = 0, pensionOwner = 0, healthOwner = 0, ltcOwner = 0;
+      var pensionFloor = false, pensionCap = false, healthFloor = false, healthCap = false;
+      if (phApplies) {
+        pensionFloor = monthlyWage < RULES.pensionMinBase;
+        pensionCap = monthlyWage > RULES.pensionMaxBase;
+        pensionBase = Math.min(RULES.pensionMaxBase, Math.max(RULES.pensionMinBase, monthlyWage));
+        pensionOwner = pensionBase * RULES.pensionRate;
+        var healthRaw = monthlyWage * RULES.healthRate;
+        healthFloor = healthRaw < RULES.healthMinOwner;
+        healthCap = healthRaw > RULES.healthMaxOwner;
+        healthOwner = Math.min(RULES.healthMaxOwner, Math.max(RULES.healthMinOwner, healthRaw));
+        ltcOwner = healthOwner * RULES.ltcRatio;
+      }
+
+      // 고용보험: 월 보수 80만원 이상, 또는 3개월 이상 계속 근무
+      var payOverThreshold = monthlyWage >= RULES.employmentMinPay - 1e-9;
+      var employmentApplies = payOverThreshold || threeMonths;
+      var employmentReason = payOverThreshold ? 'pay' : (threeMonths ? 'threeMonths' : 'none');
+      var employmentRate = RULES.unemploymentRate + size.rate;
+      var employmentOwner = employmentApplies ? monthlyWage * employmentRate : 0;
+
+      // 퇴직금 적립: 1년 이상 + 주 15시간 이상
+      var severanceApplies = longTerm && hours >= RULES.minHolidayWeeklyHours;
+      var severanceMonthly = severanceApplies ? monthlyWage * RULES.severanceRate : 0;
+
+      var insuranceTotal = pensionOwner + healthOwner + ltcOwner + employmentOwner;
+      var monthlyTotalExSev = monthlyWage + insuranceTotal;
+      var monthlyTotal = monthlyTotalExSev + severanceMonthly;
+      var hourlyReal = monthlyTotal / monthlyHours;
+      var hourlyRealExSev = monthlyTotalExSev / monthlyHours;
+      var effectiveHourly = weeklyTotal / hours;
+
+      // 경고: 2027년 최저임금 미만
+      var warning = '';
+      if (wage < RULES.minWage) warning = '시급이 2027년 최저임금(' + fmtNum(RULES.minWage) + '원)보다 낮아요. 최저임금법 위반이 될 수 있어요.';
+
+      // 항목별 내역
+      var rows = [];
+      rows.push({
+        key: 'pay', group: '급여', name: '급여 (근무분)', css: 'g-pay', on: true, amount: monthlyPay,
+        basis: '시급 ' + fmtNum(wage) + '원 × 주 ' + fmtHours(hours) + '시간 → 주 ' + fmtNum(weeklyPay) + '원 × 4.345주'
+      });
+      rows.push({
+        key: 'holiday', group: '급여', name: '주휴수당', css: 'g-pay', on: holidayApplies, amount: monthlyHoliday,
+        basis: holidayApplies
+          ? '(' + fmtHours(hours) + ' ÷ 40) × 8시간 × 시급 → 주 ' + fmtNum(weeklyHolidayPay) + '원 × 4.345주'
+          : '주 ' + fmtHours(hours) + '시간(15시간 미만) — 없음'
+      });
+      rows.push({
+        key: 'pension', group: '4대보험', name: '국민연금 (사업주 5%)', css: 'g-ins', on: phApplies, amount: pensionOwner,
+        basis: phApplies
+          ? (pensionFloor ? '기준소득월액 하한 410,000원 × 5%' : (pensionCap ? '기준소득월액 상한 6,590,000원 × 5%' : '보수월액 ' + fmtNum(monthlyWage) + '원 × 5%'))
+          : '월 ' + fmtHours(monthlyHours) + '시간(60시간 미만) — 제외'
+      });
+      rows.push({
+        key: 'health', group: '4대보험', name: '건강보험 (사업주 3.595%)', css: 'g-ins', on: phApplies, amount: healthOwner,
+        basis: phApplies
+          ? (healthFloor ? '건강보험료 하한 10,080원' : (healthCap ? '건강보험료 상한 4,715,790원' : '보수월액 ' + fmtNum(monthlyWage) + '원 × 3.595%'))
+          : '월 ' + fmtHours(monthlyHours) + '시간(60시간 미만) — 제외'
+      });
+      rows.push({
+        key: 'ltc', group: '4대보험', name: '장기요양 (사업주, 건보료 × 13.90%)', css: 'g-ins', on: phApplies, amount: ltcOwner,
+        basis: phApplies
+          ? '사업주 건강보험료 ' + fmtNum(healthOwner) + '원 × 13.90%'
+          : '건강보험과 함께 제외'
+      });
+      rows.push({
+        key: 'employment', group: '4대보험', name: '고용보험 (사업주)', css: 'g-ins', on: employmentApplies, amount: employmentOwner,
+        basis: employmentApplies
+          ? '보수월액 ' + fmtNum(monthlyWage) + '원 × ' + trimNum(employmentRate * 100) + '% (실업급여 1.0% + 고용안정 ' + size.pct + '%)' + (employmentReason === 'threeMonths' ? ' · 3개월 이상 근무' : '')
+          : '월 보수 80만원 미만·3개월 미만 — 제외'
+      });
+      rows.push({
+        key: 'severance', group: '퇴직금', name: '퇴직금 적립 (1/12)', css: 'g-sev', on: severanceApplies, amount: severanceMonthly,
+        basis: severanceApplies
+          ? '보수월액 ' + fmtNum(monthlyWage) + '원 ÷ 12 (1/12)'
+          : (hours < RULES.minHolidayWeeklyHours ? '주 15시간 미만 — 없음' : '1년 미만 근무 — 해당 없음')
+      });
+
+      var i;
+      for (i = 0; i < rows.length; i++) {
+        rows[i].amountRounded = roundWon(rows[i].amount);
+        rows[i].share = monthlyTotal > 0 ? (rows[i].amount / monthlyTotal * 100) : 0;
+        rows[i].shareText = pct1(rows[i].share) + '%';
+        rows[i].amountText = fmtWon(rows[i].amount);
+      }
+
+      // 적용 여부 칩
+      var elig = [];
+      elig.push({
+        key: 'holiday',
+        name: '주휴수당',
+        state: holidayApplies ? 'on' : 'off',
+        stateText: holidayApplies ? '적용' : '제외',
+        note: holidayApplies
+          ? '주 ' + fmtHours(hours) + '시간(15시간 이상) · 주휴 ' + fmtHours(holidayHours) + '시간'
+          : '주 ' + fmtHours(hours) + '시간(15시간 미만) · 4주 평균 기준'
+      });
+      elig.push({
+        key: 'pensionHealth',
+        name: '국민연금·건강보험',
+        state: phApplies ? 'on' : 'off',
+        stateText: phApplies ? '가입' : '제외',
+        note: '월 ' + fmtHours(monthlyHours) + '시간(60시간 ' + (phApplies ? '이상' : '미만') + ') · 장기요양 포함'
+      });
+      elig.push({
+        key: 'employment',
+        name: '고용보험',
+        state: employmentApplies ? 'on' : 'off',
+        stateText: employmentApplies ? '가입' : '제외',
+        note: employmentApplies
+          ? (employmentReason === 'pay' ? '월 보수 ' + fmtWon(monthlyWage) + ' (80만원 이상)' : '3개월 이상 계속 근무 (월 보수 80만원 미만)')
+          : '월 보수 80만원 미만 · 3개월 미만 근무'
+      });
+      elig.push({
+        key: 'severance',
+        name: '퇴직금',
+        state: severanceApplies ? 'on' : 'off',
+        stateText: severanceApplies ? '적립' : '해당 없음',
+        note: severanceApplies
+          ? '1년 이상 근무 · 주 15시간 이상 → 월 보수의 1/12'
+          : (hours < RULES.minHolidayWeeklyHours ? '주 15시간 미만' : '1년 미만 근무 예정')
+      });
+      elig.push({
+        key: 'industrial',
+        name: '산재보험',
+        state: 'note',
+        stateText: '별도',
+        note: '업종별 요율(2027년 평균 약 1.47%) · 계산에서 제외'
+      });
+
+      return {
+        ok: true,
+        wage: wage, weeklyHours: hours, sizeKey: sizeKey, sizeLabel: size.label, stabilityPct: size.pct,
+        longTerm: longTerm, threeMonths: threeMonths,
+        weeklyPay: weeklyPay, holidayHours: holidayHours, holidayApplies: holidayApplies,
+        weeklyHolidayPay: weeklyHolidayPay, weeklyTotal: weeklyTotal,
+        monthlyPay: monthlyPay, monthlyHoliday: monthlyHoliday, monthlyWage: monthlyWage,
+        monthlyHours: monthlyHours, monthlyPaidHours: monthlyPaidHours,
+        phApplies: phApplies, pensionBase: pensionBase, pensionOwner: pensionOwner,
+        healthOwner: healthOwner, ltcOwner: ltcOwner,
+        employmentApplies: employmentApplies, employmentReason: employmentReason,
+        employmentRate: employmentRate, employmentOwner: employmentOwner,
+        severanceApplies: severanceApplies, severanceMonthly: severanceMonthly,
+        insuranceTotal: insuranceTotal, monthlyTotalExSev: monthlyTotalExSev, monthlyTotal: monthlyTotal,
+        hourlyReal: hourlyReal, hourlyRealExSev: hourlyRealExSev, effectiveHourly: effectiveHourly,
+        warning: warning, rows: rows, elig: elig
+      };
+    }
+
+    /* ───────── 내보내기 텍스트 ───────── */
+    function csvEscape(v) {
+      var s = (v === null || v === undefined) ? '' : String(v);
+      if (/[",\r\n]/.test(s)) return '"' + s.replace(/"/g, '""') + '"';
+      return s;
+    }
+    function createCsv(res) {
+      var lines = [['구분', '항목', '계산 기준', '월 금액(원)', '비중(%)'].map(csvEscape).join(',')];
+      for (var i = 0; i < res.rows.length; i++) {
+        var r = res.rows[i];
+        lines.push([r.group, r.name, r.basis, String(r.amountRounded), pct1(r.share)].map(csvEscape).join(','));
+      }
+      lines.push(['합계', '월 총부담', '급여·주휴·사업주 4대보험·퇴직금 적립 합계', String(roundWon(res.monthlyTotal)), '100.0'].map(csvEscape).join(','));
+      return '\uFEFF' + lines.join('\r\n') + '\r\n';
+    }
+    function createCopyText(res) {
+      var L = [];
+      L.push('[알바 인건비 계산기 — 사장님 총부담]');
+      L.push('시급 ' + fmtWon(res.wage) + ' · 주 ' + fmtHours(res.weeklyHours) + '시간 · ' + res.sizeLabel + ' 사업장 · 1년 이상: ' + (res.longTerm ? '예' : '아니요') + ' · 3개월 이상: ' + (res.threeMonths ? '예' : '아니요'));
+      L.push('사장님 월 총부담 ' + fmtWon(res.monthlyTotal) + ' (월 보수 ' + fmtWon(res.monthlyWage) + ' + 사업주 4대보험 ' + fmtWon(res.insuranceTotal) + ' + 퇴직금 적립 ' + fmtWon(res.severanceMonthly) + ')');
+      L.push('시간당 실질 인건비 ' + fmtWon(res.hourlyReal) + ' · 주휴 포함 시급 ' + fmtWon(res.effectiveHourly));
+      L.push('적용: ' + res.elig.map(function (e) { return e.name + ' ' + e.stateText; }).join(' · '));
+      L.push('');
+      L.push('항목 | 계산 기준 | 월 금액 | 비중');
+      for (var i = 0; i < res.rows.length; i++) {
+        var r = res.rows[i];
+        L.push([r.name, r.basis, r.amountText, r.shareText].join(' | '));
+      }
+      L.push('');
+      L.push('합계 |  | ' + fmtWon(res.monthlyTotal) + ' | 100.0%');
+      L.push('※ 2027-01-01 기준 참고용 계산 · 실제 보험료·퇴직금은 기준소득월액·업종·급여 조건에 따라 달라질 수 있어요. 산재보험은 업종별 요율이라 제외했어요.');
+      return L.join('\n');
+    }
+    function csvFileName() { return 'parttime-employer-' + RULES.asOf.replace(/-/g, '') + '.csv'; }
+
+    /* ───────── 화면 ───────── */
+    var els = {};
+    var lastResult = null;
+    function $(id) { return document.getElementById(id); }
+
+    function renderError(message) {
+      els.formMsg.textContent = message;
+      els.formMsg.className = 'form-msg is-error';
+      els.hcLabel.textContent = '사장님 월 총부담';
+      els.totalCost.textContent = '—';
+      els.totalSub.textContent = '입력값을 확인해 주세요.';
+      els.hourlyCost.textContent = '—';
+      els.insuranceCost.textContent = '—';
+      els.severanceCost.textContent = '—';
+      els.effectiveWage.textContent = '—';
+      els.resultMeta.textContent = '입력값을 확인해 주세요.';
+      els.costBody.innerHTML = '';
+      var tr = document.createElement('tr');
+      tr.className = 'empty-row';
+      var cell = document.createElement('td');
+      cell.colSpan = 4;
+      cell.textContent = message;
+      tr.appendChild(cell);
+      els.costBody.appendChild(tr);
+      els.totalsLine.textContent = '';
+      els.eligList.innerHTML = '';
+      ['barPay', 'barHoliday', 'barInsurance', 'barSeverance'].forEach(function (id) { els[id].style.width = '0%'; });
+      els.barTotal.textContent = '—';
+      els.copyBtn.disabled = true;
+      els.csvBtn.disabled = true;
+      els.actionMsg.textContent = '';
+    }
+
+    function renderSuccess(res) {
+      var i;
+      if (res.warning) {
+        els.formMsg.textContent = res.warning;
+        els.formMsg.className = 'form-msg is-warn';
+      } else {
+        els.formMsg.textContent = '';
+        els.formMsg.className = 'form-msg';
+      }
+
+      els.hcLabel.textContent = res.severanceApplies ? '사장님 월 총부담 (퇴직금 적립 포함)' : '사장님 월 총부담 (퇴직금 적립 제외)';
+      els.totalCost.textContent = fmtNum(res.monthlyTotal);
+      els.totalSub.textContent = '월 보수 ' + fmtWon(res.monthlyWage) + ' + 사업주 4대보험 ' + fmtWon(res.insuranceTotal) + ' + 퇴직금 적립 ' + fmtWon(res.severanceMonthly) + ' · 월 근무 ' + fmtHours(res.monthlyHours) + '시간';
+      els.hourlyCost.innerHTML = '';
+      els.hourlyCost.appendChild(document.createTextNode(fmtWon(res.hourlyReal)));
+      var hs = document.createElement('small');
+      hs.textContent = '월 총부담 ÷ 월 ' + fmtHours(res.monthlyHours) + '시간';
+      els.hourlyCost.appendChild(hs);
+      els.insuranceCost.innerHTML = '';
+      els.insuranceCost.appendChild(document.createTextNode(fmtWon(res.insuranceTotal)));
+      var is = document.createElement('small');
+      is.textContent = res.phApplies ? '국민연금·건강·장기요양·고용' : (res.employmentApplies ? '고용보험만 가입' : '가입 대상 아님');
+      els.insuranceCost.appendChild(is);
+      els.severanceCost.innerHTML = '';
+      els.severanceCost.appendChild(document.createTextNode(res.severanceApplies ? fmtWon(res.severanceMonthly) : '해당 없음'));
+      var ss = document.createElement('small');
+      ss.textContent = res.severanceApplies ? '월 보수의 1/12 (8.33%)' : (res.weeklyHours < 15 ? '주 15시간 미만' : '1년 미만 근무');
+      els.severanceCost.appendChild(ss);
+      els.effectiveWage.innerHTML = '';
+      els.effectiveWage.appendChild(document.createTextNode(fmtWon(res.effectiveHourly)));
+      var es = document.createElement('small');
+      es.textContent = res.holidayApplies ? '주휴 ' + fmtHours(res.holidayHours) + '시간 포함' : '주휴수당 없음';
+      els.effectiveWage.appendChild(es);
+
+      els.resultMeta.textContent = '2027-01-01 요율 기준 · ' + res.sizeLabel + ' 사업장 · 월 4.345주 환산';
+
+      // 막대 비중
+      function w(key) {
+        var p = 0;
+        for (var k = 0; k < res.rows.length; k++) if (res.rows[k].key === key) p = res.rows[k].share;
+        return Math.max(0, p).toFixed(2) + '%';
+      }
+      els.barPay.style.width = w('pay');
+      els.barHoliday.style.width = w('holiday');
+      var ins = 0;
+      ['pension', 'health', 'ltc', 'employment'].forEach(function (k) { for (var j = 0; j < res.rows.length; j++) if (res.rows[j].key === k) ins += res.rows[j].share; });
+      els.barInsurance.style.width = Math.max(0, ins).toFixed(2) + '%';
+      els.barSeverance.style.width = w('severance');
+
+      // 표
+      els.costBody.innerHTML = '';
+      var frag = document.createDocumentFragment();
+      for (i = 0; i < res.rows.length; i++) {
+        var r = res.rows[i];
+        var tr = document.createElement('tr');
+        if (r.on) tr.className = 'is-on'; else tr.className = 'is-off';
+        tr.setAttribute('data-key', r.key);
+
+        var tdName = document.createElement('td');
+        tdName.className = 'cell-name';
+        tdName.setAttribute('data-label', '항목');
+        var grp = document.createElement('span');
+        grp.className = 'row-group ' + r.css;
+        grp.textContent = r.group;
+        var nm = document.createElement('span');
+        nm.className = 'row-name';
+        nm.textContent = r.name;
+        tdName.appendChild(grp);
+        tdName.appendChild(nm);
+
+        var tdBasis = document.createElement('td');
+        tdBasis.className = 'cell-basis';
+        tdBasis.setAttribute('data-label', '계산 기준');
+        tdBasis.textContent = r.basis;
+
+        var tdWon = document.createElement('td');
+        tdWon.className = 'won';
+        tdWon.setAttribute('data-label', '월 금액');
+        tdWon.textContent = r.amountText;
+
+        var tdShare = document.createElement('td');
+        tdShare.className = 'share';
+        tdShare.setAttribute('data-label', '비중');
+        tdShare.textContent = r.shareText;
+
+        tr.appendChild(tdName);
+        tr.appendChild(tdBasis);
+        tr.appendChild(tdWon);
+        tr.appendChild(tdShare);
+        frag.appendChild(tr);
+      }
+      var trT = document.createElement('tr');
+      trT.className = 'total-row';
+      var tName = document.createElement('td');
+      tName.className = 'cell-name';
+      tName.setAttribute('data-label', '합계');
+      tName.textContent = '월 총부담 합계';
+      var tBasis = document.createElement('td');
+      tBasis.className = 'cell-basis';
+      tBasis.setAttribute('data-label', '설명');
+      tBasis.textContent = '급여·주휴수당 + 사업주 4대보험 + 퇴직금 적립';
+      var tWon = document.createElement('td');
+      tWon.className = 'won';
+      tWon.setAttribute('data-label', '월 금액');
+      tWon.textContent = fmtWon(res.monthlyTotal);
+      var tShare = document.createElement('td');
+      tShare.className = 'share';
+      tShare.setAttribute('data-label', '비중');
+      tShare.textContent = '100.0%';
+      trT.appendChild(tName);
+      trT.appendChild(tBasis);
+      trT.appendChild(tWon);
+      trT.appendChild(tShare);
+      frag.appendChild(trT);
+      els.costBody.appendChild(frag);
+
+      els.totalsLine.innerHTML = '';
+      var parts = [
+        ['월 보수', fmtWon(res.monthlyWage)],
+        ['사업주 4대보험', fmtWon(res.insuranceTotal)],
+        ['퇴직금 적립', fmtWon(res.severanceMonthly)],
+        ['월 총부담', fmtWon(res.monthlyTotal)]
+      ];
+      for (i = 0; i < parts.length; i++) {
+        if (i) els.totalsLine.appendChild(document.createTextNode(' · '));
+        els.totalsLine.appendChild(document.createTextNode(parts[i][0] + ' '));
+        var b = document.createElement('b');
+        b.textContent = parts[i][1];
+        els.totalsLine.appendChild(b);
+      }
+
+      // 적용 여부
+      els.eligList.innerHTML = '';
+      var ul = document.createDocumentFragment();
+      for (i = 0; i < res.elig.length; i++) {
+        var e = res.elig[i];
+        var li = document.createElement('li');
+        li.setAttribute('data-key', e.key);
+        var en = document.createElement('span');
+        en.className = 'elig-name';
+        en.textContent = e.name;
+        var ch = document.createElement('span');
+        ch.className = 'chip ' + e.state;
+        ch.textContent = e.stateText;
+        var note = document.createElement('span');
+        note.className = 'elig-note';
+        note.textContent = e.note;
+        li.appendChild(en);
+        li.appendChild(ch);
+        li.appendChild(note);
+        ul.appendChild(li);
+      }
+      els.eligList.appendChild(ul);
+
+      els.barTotal.textContent = fmtWon(res.monthlyTotal);
+      els.copyBtn.disabled = false;
+      els.csvBtn.disabled = false;
+    }
+
+    function currentInput() {
+      return {
+        wage: els.wage.value,
+        weeklyHours: els.hours.value,
+        size: els.size.value,
+        longTerm: els.longTerm.checked,
+        threeMonths: els.threeMonths.checked
+      };
+    }
+
+    function render() {
+      var res = compute(currentInput());
+      lastResult = res;
+      if (!res.ok) { renderError(res.error); return; }
+      renderSuccess(res);
+    }
+
+    function fallbackCopy(text) {
+      try {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = document.execCommand('copy');
+        document.body.removeChild(ta);
+        return ok;
+      } catch (err) { return false; }
+    }
+    function handleCopy() {
+      if (!lastResult || !lastResult.ok) return;
+      var text = createCopyText(lastResult);
+      var done = function (ok) {
+        els.actionMsg.textContent = ok ? '결과를 복사했어요. 메모나 메신저에 붙여 넣어 보세요.' : '복사가 잘 안 됐어요. 표의 내용을 길게 눌러 복사해 주세요.';
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(fallbackCopy(text)); });
+      } else {
+        done(fallbackCopy(text));
+      }
+    }
+    function handleCsv() {
+      if (!lastResult || !lastResult.ok) return;
+      var csv = createCsv(lastResult);
+      var blob = new Blob([csv], { type: 'text/csv;charset=utf-8' });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      var name = csvFileName();
+      a.href = url;
+      a.download = name;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
+      els.actionMsg.textContent = 'CSV 파일을 저장했어요 (' + name + ')';
+    }
+
+    function setDefaults() {
+      els.wage.value = '10700';
+      els.hours.value = '20';
+      els.size.value = 'under150';
+      els.threeMonths.checked = false;
+      els.longTerm.checked = true;
+    }
+    function readQuery() {
+      try {
+        var q = new URLSearchParams(window.location.search);
+        var w = q.get('wage');
+        if (w !== null && w !== '' && isFinite(Number(w)) && Number(w) > 0) els.wage.value = String(Number(w));
+        var h = q.get('hours');
+        if (h !== null && h !== '' && isFinite(Number(h)) && Number(h) > 0 && Number(h) <= 40) els.hours.value = String(Number(h));
+        var s = q.get('size');
+        if (s && SIZES[s]) els.size.value = s;
+        var l = q.get('long');
+        if (l === '1' || l === '0') els.longTerm.checked = (l === '1');
+        var t = q.get('three');
+        if (t === '1' || t === '0') els.threeMonths.checked = (t === '1');
+      } catch (err) { /* 주소 매개변수는 없어도 그만 */ }
+    }
+
+    function init() {
+      els = {
+        wage: $('wage'), hours: $('hours'), size: $('size'),
+        threeMonths: $('threeMonths'), longTerm: $('longTerm'),
+        resetBtn: $('resetBtn'), copyBtn: $('copyBtn'), csvBtn: $('csvBtn'),
+        formMsg: $('formMsg'), actionMsg: $('actionMsg'), resultMeta: $('resultMeta'),
+        hcLabel: $('hcLabel'), totalCost: $('totalCost'), totalSub: $('totalSub'),
+        hourlyCost: $('hourlyCost'), insuranceCost: $('insuranceCost'),
+        severanceCost: $('severanceCost'), effectiveWage: $('effectiveWage'),
+        costBody: $('costBody'), totalsLine: $('totalsLine'), eligList: $('eligList'),
+        barPay: $('barPay'), barHoliday: $('barHoliday'), barInsurance: $('barInsurance'), barSeverance: $('barSeverance'),
+        barTotal: $('barTotal')
+      };
+      setDefaults();
+      readQuery();
+      render();
+
+      els.wage.addEventListener('input', render);
+      els.wage.addEventListener('change', render);
+      els.hours.addEventListener('input', render);
+      els.hours.addEventListener('change', render);
+      els.size.addEventListener('change', render);
+      els.longTerm.addEventListener('change', render);
+      els.threeMonths.addEventListener('change', render);
+      els.resetBtn.addEventListener('click', function () { setDefaults(); render(); els.actionMsg.textContent = ''; });
+      els.copyBtn.addEventListener('click', handleCopy);
+      els.csvBtn.addEventListener('click', handleCsv);
+    }
+
+    window.ParttimeEmployerCalc = {
+      RULES: RULES,
+      SIZES: SIZES,
+      compute: compute,
+      holidayHoursFor: holidayHoursFor,
+      roundWon: roundWon,
+      fmtNum: fmtNum,
+      fmtWon: fmtWon,
+      pct1: pct1,
+      createCsv: createCsv,
+      createCopyText: createCopyText,
+      csvFileName: csvFileName
+    };
+
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+    else init();
+  })();
+  </script>
+  <!-- Private, cookie-less visitor stats (GoatCounter) — dashboard visible only to the logged-in owner -->
+  <script data-goatcounter="https://koreansumilim.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
